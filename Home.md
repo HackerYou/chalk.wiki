@@ -7,7 +7,9 @@ Welcome to the chalk wiki!
 Use three backticks around all code blocks and append the syntax. Highlight will take care of the syntax highlighting.
 
 ```html
+```
 <div></div>
+```
 ```
 
 ### Headings

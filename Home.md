@@ -12,10 +12,11 @@ Use three backticks around all code blocks and append the syntax. Highlight will
 
 ### Headings
 
-Start all headings within a topic as an h3
+Start all headings within a topic as an h3, and go down the headings from there.
 
+```html
+### Intro To HTML
 ```
-
 
 
 

@@ -6,10 +6,8 @@ Welcome to the chalk wiki!
 
 Use three backticks around all code blocks and append the syntax. Highlight will take care of the syntax highlighting.
 
+```bash
 ```html
-```
-<div></div>
-```
 ```
 
 ### Headings

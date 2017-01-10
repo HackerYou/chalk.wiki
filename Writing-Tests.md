@@ -1,0 +1,1 @@
+## Notes about how to use Jest and Enzyme to write unit tests.
